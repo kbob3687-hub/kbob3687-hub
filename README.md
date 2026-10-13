@@ -21,7 +21,14 @@ A native Pi adapter for **durable cross-session memory and reusable skill learni
 * Branch isolation & fail-open design
 * Unit tests + real Pi / MemoryCore E2E verification
 
-**Open-source PR:** TencentCloud/TencentDB-Agent-Memory#1070
+**Original PR:** [TencentCloud/TencentDB-Agent-Memory#1070](https://github.com/TencentCloud/TencentDB-Agent-Memory/pull/1070) — closed, as the project adopted the proxy-first Pi integration in [#1126](https://github.com/TencentCloud/TencentDB-Agent-Memory/pull/1126).
+
+At the maintainers' invitation, I'm continuing the non-overlapping work as four independent follow-up contributions targeting `feat/server_team`:
+
+* [#1391 — Durable outbox](https://github.com/TencentCloud/TencentDB-Agent-Memory/issues/1391): atomic leases, at-least-once delivery, and dead-letter isolation, aligned with the idempotency contract in #1142.
+* [#1392 — `/tree` branch isolation](https://github.com/TencentCloud/TencentDB-Agent-Memory/issues/1392): dedicated memory identities via the `tdai-memory/branch@1` marker to prevent cross-branch contamination.
+* [#1393 — `/tdai-memory-forget`](https://github.com/TencentCloud/TencentDB-Agent-Memory/issues/1393): interactive memory deletion with a redacted preview and explicit confirmation.
+* [#1394 — Skill capture & sync](https://github.com/TencentCloud/TencentDB-Agent-Memory/issues/1394): five-role capture pipeline and `/tdai-memory-sync-skills`, preserving user-authored skills.
 
 ---
 
